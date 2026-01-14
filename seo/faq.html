@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ & Privacy – NaijaPOS Calculator</title>
+  <meta name="description" content="Frequently asked questions about NaijaPOS Calculator, POS charges in Nigeria, and our privacy policy." />
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/light.css" id="light-theme" />
+  <link rel="stylesheet" href="../css/dark.css" id="dark-theme" disabled />
+</head>
+
+<body>
+
+<a href="../index.html">← Back to Calculator</a>
+
+<main class="main-content">
+
+  <h1>FAQ & Privacy</h1>
+
+  <section>
+    <h2>General Questions</h2>
+
+    <h3>What is NaijaPOS Calculator?</h3>
+    <p>
+      NaijaPOS Calculator is a free tool that helps Nigerian POS agents calculate
+      profit per transaction, daily profit, and estimated monthly earnings.
+    </p>
+
+    <h3>Who is this calculator for?</h3>
+    <p>
+      This tool is built specifically for Nigerian POS agents, kiosk owners,
+      and anyone who earns money through POS transactions.
+    </p>
+
+    <h3>Is NaijaPOS Calculator free?</h3>
+    <p>
+      Yes. The calculator is 100% free to use. No registration or payment is required.
+    </p>
+  </section>
+
+  <section>
+    <h2>POS Charges & Calculations</h2>
+
+    <h3>How are profits calculated?</h3>
+    <p>
+      You enter the transaction amount, POS charge (flat or percentage),
+      and the number of transactions you do per day.
+      The calculator shows your profit per transaction, daily profit,
+      and a 30-day monthly estimate.
+    </p>
+
+    <h3>Can I choose between ₦ and percentage charges?</h3>
+    <p>
+      Yes. You can select either a flat charge (₦) or a percentage (%) depending
+      on how you charge customers.
+    </p>
+
+    <h3>Are the calculations accurate?</h3>
+    <p>
+      Yes. All calculations are done instantly in your browser using basic
+      arithmetic. No estimates or assumptions are hidden.
+    </p>
+  </section>
+
+  <section>
+    <h2>Privacy & Data</h2>
+
+    <h3>Do you collect my data?</h3>
+    <p>
+      No. NaijaPOS Calculator does not collect, store, or send any personal data.
+    </p>
+
+    <h3>Is my information saved anywhere?</h3>
+    <p>
+      The calculator may save your last inputs locally on your device
+      using browser storage, only for your convenience.
+      This data never leaves your device.
+    </p>
+
+    <h3>Do you use cookies?</h3>
+    <p>
+      No tracking cookies are used. Any future analytics will be anonymous
+      and used only to improve the site.
+    </p>
+  </section>
+
+  <section>
+    <h2>Technical & Usage</h2>
+
+    <h3>Does this work offline?</h3>
+    <p>
+      Yes. Once loaded, the calculator can work without an internet connection.
+    </p>
+
+    <h3>Can I use this on my phone?</h3>
+    <p>
+      Yes. The site is mobile-friendly and designed for daily use on smartphones.
+    </p>
+
+    <h3>Is this affiliated with banks or POS companies?</h3>
+    <p>
+      No. NaijaPOS Calculator is an independent tool and is not owned by any bank
+      or POS provider.
+    </p>
+  </section>
+
+  <p>
+    <strong>Summary:</strong><br />
+    No login. No tracking. No data collection. Just a simple tool for Nigerian POS agents.
+  </p>
+
+</main>
+
+<!-- DARK MODE SYNC -->
+<script>
+  const theme = localStorage.getItem("naijaPOSTheme") || "light";
+  const lightTheme = document.getElementById("light-theme");
+  const darkTheme = document.getElementById("dark-theme");
+
+  if (theme === "dark") {
+    darkTheme.disabled = false;
+    lightTheme.disabled = true;
+  }
+</script>
+
+</body>
+</html>
+

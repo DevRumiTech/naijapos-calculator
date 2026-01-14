@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Understanding POS Charges in Nigeria</title>
+  <meta name="description" content="Understand POS charges in Nigeria, including flat fees and percentage-based charges." />
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/light.css" id="light-theme" />
+  <link rel="stylesheet" href="../css/dark.css" id="dark-theme" disabled />
+</head>
+
+<body>
+
+<a href="../index.html">← Back to Calculator</a>
+
+<main class="main-content">
+
+  <h1>Understanding POS Charges in Nigeria</h1>
+
+  <p>
+    POS charges are the fees customers pay when using POS services.
+    These charges vary by location, bank, and agent.
+  </p>
+
+  <h2>Types of POS Charges</h2>
+
+  <h3>Flat Charges (₦)</h3>
+  <p>
+    A flat charge means you charge the same amount regardless of
+    transaction size. Example: ₦200 per withdrawal.
+  </p>
+
+  <h3>Percentage Charges (%)</h3>
+  <p>
+    A percentage charge depends on the transaction amount.
+    Example: 1.5% of ₦10,000 equals ₦150.
+  </p>
+
+  <h2>Which Is Better?</h2>
+  <p>
+    Flat charges are simple and predictable.
+    Percentage charges can earn more on large transactions.
+    The best option depends on your customers and location.
+  </p>
+
+  <h2>Use a Calculator</h2>
+  <p>
+    To avoid mistakes, use the NaijaPOS Calculator to compare
+    flat and percentage charges instantly.
+  </p>
+
+</main>
+
+<!-- DARK MODE SYNC -->
+<script>
+  const theme = localStorage.getItem("naijaPOSTheme") || "light";
+  const lightTheme = document.getElementById("light-theme");
+  const darkTheme = document.getElementById("dark-theme");
+
+  if (theme === "dark") {
+    darkTheme.disabled = false;
+    lightTheme.disabled = true;
+  }
+</script>
+
+</body>
+</html>

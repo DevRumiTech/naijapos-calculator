@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <!-- BASIC META -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="NaijaPOS Calculator" />
+
+  <!-- SEO -->
+  <title>NaijaPOS Calculator – POS Charges & Profit Calculator for Nigeria</title>
+  <meta name="description" content="Free POS profit calculator for Nigerian agents. Calculate daily and monthly earnings instantly. No login. No data collection." />
+  <meta name="keywords" content="Naija POS calculator, POS profit Nigeria, POS charges Nigeria, POS agent earnings" />
+
+  <!-- SOCIAL -->
+  <meta property="og:title" content="NaijaPOS Calculator" />
+  <meta property="og:description" content="Calculate POS profits instantly. No sign-up. No data collected." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/naijapos-preview.png" />
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/png" href="assets/favicon/favicon.png" />
+
+  <!-- STYLES -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/light.css" id="light-theme" />
+  <link rel="stylesheet" href="css/dark.css" id="dark-theme" disabled />
+
+  <!-- ANALYTICS PLACEHOLDER -->
+  <!-- Google Analytics will be added later -->
+</head>
+
+<body>
+
+  <!-- TOP AD -->
+  <aside class="ad-slot ad-top" aria-label="Advertisement">
+    <!-- ads/top-ad.html -->
+  </aside>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/images/logo.png" alt="NaijaPOS Calculator Logo" class="logo" />
+      <div>
+        <h1>NaijaPOS Calculator</h1>
+        <p class="tagline">POS Charges & Profit Calculator for Nigerian Agents</p>
+      </div>
+    </div>
+
+    <!-- THEME BUTTONS -->
+    <div class="theme-buttons">
+      <button id="lightModeBtn" class="theme-btn active">Light</button>
+      <button id="darkModeBtn" class="theme-btn">Dark</button>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+      <span>✅ No login required</span>
+      <span>✅ No data collected</span>
+      <span>✅ Works offline</span>
+      <span>✅ 100% free</span>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="calculator-card">
+      <h2>POS Profit Calculator</h2>
+
+      <form id="calculatorForm" autocomplete="off">
+
+        <!-- TRANSACTION AMOUNT -->
+        <div class="form-group">
+          <label for="transactionAmount">Transaction Amount (₦)</label>
+          <input type="number" id="transactionAmount" placeholder="e.g. 10000" min="0" />
+        </div>
+
+        <!-- CHARGE TYPE -->
+        <div class="form-group">
+          <label>POS Charge Type</label>
+          <div class="charge-type">
+            <label>
+              <input type="radio" name="chargeType" value="flat" checked />
+              Flat (₦)
+            </label>
+            <label>
+              <input type="radio" name="chargeType" value="percent" />
+              Percentage (%)
+            </label>
+          </div>
+        </div>
+
+        <!-- CHARGE VALUE -->
+        <div class="form-group">
+          <label for="posCharge">POS Charge Value</label>
+          <input type="number" id="posCharge" placeholder="e.g. 200 or 1.5" min="0" />
+        </div>
+
+        <!-- TRANSACTION COUNT -->
+        <div class="form-group">
+          <label for="transactionCount">Daily Transaction Count</label>
+          <input type="number" id="transactionCount" placeholder="e.g. 30" min="0" />
+        </div>
+
+        <div class="form-actions">
+          <button type="reset" id="resetBtn">Reset</button>
+        </div>
+      </form>
+
+      <!-- RESULTS -->
+      <div class="results" aria-live="polite">
+        <div class="result-item">
+          <span>Profit per Transaction</span>
+          <strong id="profitPerTxn">₦0</strong>
+        </div>
+        <div class="result-item">
+          <span>Daily Profit</span>
+          <strong id="dailyProfit">₦0</strong>
+        </div>
+        <div class="result-item">
+          <span>Monthly Profit (30 days)</span>
+          <strong id="monthlyProfit">₦0</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- BELOW CALCULATOR AD -->
+    <aside class="ad-slot ad-inline" aria-label="Advertisement">
+      <!-- ads/below-calculator-ad.html -->
+    </aside>
+
+    <!-- VALUE + TRUST -->
+    <section class="value-section">
+      <h2>Built for Nigerian POS Agents</h2>
+      <ul>
+        <li>Clear ₦ or % charge selection</li>
+        <li>Profit per transaction breakdown</li>
+        <li>Daily & monthly earnings estimate</li>
+        <li>No tracking, no cookies, no personal data</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <nav class="footer-links">
+      <a href="seo/how-pos-agents-make-money.html">How POS Agents Make Money</a>
+      <a href="seo/understanding-pos-charges.html">Understanding POS Charges</a>
+      <a href="seo/faq.html">FAQ & Privacy</a>
+    </nav>
+
+    <!-- FOOTER AD -->
+    <aside class="ad-slot ad-footer" aria-label="Advertisement">
+      <!-- ads/footer-ad.html -->
+    </aside>
+
+    <p>
+      © 2026 NaijaPOS Calculator • No data collection • Static & secure
+    </p>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
